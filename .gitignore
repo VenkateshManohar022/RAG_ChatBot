@@ -1,0 +1,11 @@
+phi_env/
+Python Practise/
+Python-Framework/
+__pycache__/
+Python-App
+1_vector_db
+.env
+
+app_local_streamlit.py
+streamlit_Agent.py
+gradio_agent.py
